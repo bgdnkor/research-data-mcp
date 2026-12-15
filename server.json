@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bgdnkor/research-data-mcp",
+  "title": "Research & Grants Data MCP",
+  "description": "Search 250M+ OpenAlex scholarly papers, resolve DOIs, and find US federal grants (Grants.gov)",
+  "websiteUrl": "https://github.com/bgdnkor/research-data-mcp",
+  "repository": {
+    "url": "https://github.com/bgdnkor/research-data-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/bgdnkor/research-data-mcp:1.0.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://research-data-api.gangkor1991.workers.dev/mcp"
+    }
+  ]
+}
